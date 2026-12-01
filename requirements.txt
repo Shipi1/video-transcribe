@@ -1,0 +1,3 @@
+faster-whisper==1.2.1
+yt-dlp[default]
+yake>=0.4.8,<1
